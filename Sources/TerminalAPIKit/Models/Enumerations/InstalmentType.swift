@@ -8,7 +8,7 @@
 import Foundation
 
 public enum InstalmentType: String, Codable {
-    case deferredInstalment = "DeferredInstalment"
+    case deferredInstalments = "DeferredInstalments"
     case equalInstalments = "EqualInstalments"
-    case unequalInstalments = "UnequalInstalments"
+    case inequalInstalments = "InequalInstalments"
 }
